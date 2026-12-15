@@ -1,0 +1,47 @@
+{
+  "issue_mode": 0,
+  "invoice_type": 5,
+  "related_invoice_id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+  "template_id": "1C26TAA",
+  "currency": "VND",
+  "exchange_rate": 1,
+  "note": "Trả một gói phần mềm và mua thêm một gói hỗ trợ.",
+  "items": [
+    {
+      "item_type": 1,
+      "line_number": 1,
+      "name": "Gói phần mềm",
+      "unit": "Gói",
+      "quantity": -1,
+      "unit_price": 5000000,
+      "amount_before_discount": -5000000,
+      "discount_rate": 0,
+      "discount_amount": 0,
+      "amount": -5000000,
+      "vat_rate": 10,
+      "tax_amount": -500000,
+      "line_total": -5500000
+    },
+    {
+      "item_type": 1,
+      "line_number": 2,
+      "name": "Gói hỗ trợ",
+      "unit": "Gói",
+      "quantity": 1,
+      "unit_price": 2000000,
+      "amount_before_discount": 2000000,
+      "discount_rate": 0,
+      "discount_amount": 0,
+      "amount": 2000000,
+      "vat_rate": 10,
+      "tax_amount": 200000,
+      "line_total": 2200000
+    }
+  ],
+  "subtotal": -3000000,
+  "trade_discount": 0,
+  "other_deduction": 0,
+  "tax_total": -300000,
+  "total": -3300000,
+  "total_in_words": "Âm ba triệu ba trăm nghìn đồng"
+}

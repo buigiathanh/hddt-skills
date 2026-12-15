@@ -1,0 +1,37 @@
+{
+  "issue_mode": 0,
+  "invoice_type": 1,
+  "related_invoice_id": "7c9e6679-7425-40de-944b-e07fc1f90ae7",
+  "template_id": "1C26TAA",
+  "currency": "VND",
+  "exchange_rate": 1,
+  "note": "Thay thế hoá đơn đã lập sai số lượng.",
+  "buyer": {
+    "name": "Công ty TNHH ABC",
+    "tax_code": "0312345678",
+    "address": "123 Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh"
+  },
+  "items": [
+    {
+      "item_type": 1,
+      "line_number": 1,
+      "name": "Gói phần mềm",
+      "unit": "Gói",
+      "quantity": 2,
+      "unit_price": 5000000,
+      "amount_before_discount": 10000000,
+      "discount_rate": 0,
+      "discount_amount": 0,
+      "amount": 10000000,
+      "vat_rate": 10,
+      "tax_amount": 1000000,
+      "line_total": 11000000
+    }
+  ],
+  "subtotal": 10000000,
+  "trade_discount": 0,
+  "other_deduction": 0,
+  "tax_total": 1000000,
+  "total": 11000000,
+  "total_in_words": "Mười một triệu đồng"
+}
