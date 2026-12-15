@@ -2,13 +2,13 @@
 
 Skill hướng dẫn trợ lý AI làm việc với hoá đơn điện tử qua API hddt.dev.
 
-Thư mục này là một Agent Skill. Tên thư mục phải giữ là `hddt-hoa-don`, trùng với `name` trong `SKILL.md`.
+Repo này là một Agent Skill. Khi cài, đặt nội dung vào thư mục tên `hddt-hoa-don`, trùng với `name` trong `SKILL.md`.
 
 ## Cài đặt
 
-- Claude: tải file ZIP có thư mục `hddt-hoa-don` lên phần Skills, rồi bật skill. Không giải nén trước khi tải lên Claude.
-- Claude Code: chép thư mục vào `~/.claude/skills/hddt-hoa-don` hoặc `.claude/skills/hddt-hoa-don`.
-- Cursor: chép thư mục vào `.cursor/skills/hddt-hoa-don`.
+- Claude: nén thư mục `hddt-hoa-don` (có `SKILL.md` bên trong) thành ZIP, tải lên phần Skills rồi bật skill. Không giải nén trước khi tải lên Claude.
+- Claude Code: chép toàn bộ nội dung repo vào `~/.claude/skills/hddt-hoa-don` hoặc `.claude/skills/hddt-hoa-don`.
+- Cursor: chép toàn bộ nội dung repo vào `.cursor/skills/hddt-hoa-don`.
 - Nền tảng khác: đặt thư mục có `SKILL.md` vào nơi công cụ đọc Agent Skills.
 
 ## Thông tin cần có
